@@ -61,6 +61,19 @@
       "automerge": true
     },
     {
+      "description": "0.x minors of devDependencies: they never ship, and PR CI runs them (tests, build, lint), so a breaking minor fails CI instead of reaching prod",
+      "matchDepTypes": [
+        "devDependencies"
+      ],
+      "matchUpdateTypes": [
+        "minor"
+      ],
+      "matchCurrentVersion": "/^v?0\\./",
+      "groupName": "all non-major dependencies",
+      "groupSlug": "all-minor-patch",
+      "automerge": true
+    },
+    {
       "description": "Pinning ships no new code, and digests carry no release timestamp, so the release-age gate would hold pin PRs pending forever",
       "matchUpdateTypes": [
         "pin",
@@ -127,7 +140,8 @@
         "minor",
         "major"
       ],
-      "groupName": "drizzle"
+      "groupName": "drizzle",
+      "automerge": false
     }
   ],
   "minimumReleaseAgePackageManagerSync": true

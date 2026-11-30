@@ -22,7 +22,7 @@ Prefer adding rules here over repo-specific `packageRules`: a rule that is harml
 | Schedule | Weekly, any time on Monday (Europe/Stockholm). Security fixes any time. |
 | Release age | Waits 3 days after a release before proposing it (1 day for security fixes). |
 | Non-major | Stable minor/patch/pin/digest updates grouped into one PR, automerged on green CI. |
-| 0.x packages | Patches join the weekly group and automerge. Minors get separate PRs, not automerged (minor bumps are breaking), except CI-exercised tooling (`oxfmt`, `tsdown`, `prettier-plugin-tailwindcss`), which joins the weekly group. |
+| 0.x packages | Patches join the weekly group and automerge. Minors get separate PRs, not automerged (minor bumps are breaking), except devDependencies and CI-exercised tooling (`oxfmt`, `tsdown`, `prettier-plugin-tailwindcss`), which join the weekly group and automerge. |
 | Majors | One PR per package, manual review. |
 | Node / `@types/node` majors | Held on the Dependency Dashboard until approved (includes the `setup-node` `node-version` input). |
 | vitest + `@vitest/*` majors | Grouped. |
